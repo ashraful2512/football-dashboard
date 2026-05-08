@@ -1,0 +1,17 @@
+[server]
+port = 5000
+headless = true
+enableXsrfProtection = false
+enableCORS = false
+
+[theme]
+base = "dark"
+
+[browser]
+gatherUsageStats = false
+
+[ui]
+hideTopBar = true
+
+[client]
+toolbarMode = "minimal"
