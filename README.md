@@ -1,6 +1,13 @@
 # Football Player Stats Analytics Dashboard
 
+[![Deployed on Render](https://img.shields.io/badge/Deployed%20on-Render-blue?style=for-the-badge&logo=render)](https://football-analytics-60l4.onrender.com)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-View%20Now-green?style=for-the-badge&logo=streamlit)](https://football-analytics-60l4.onrender.com)
+
 A professional football analytics dashboard powered by **real live data** from [football-data.org](https://football-data.org), built with Python and Streamlit.
+
+## 🚀 Live Demo
+
+**Check out the live dashboard**: [https://football-analytics-60l4.onrender.com](https://football-analytics-60l4.onrender.com)
 
 ## Features
 
@@ -71,7 +78,24 @@ Data is fetched from [football-data.org](https://www.football-data.org/client/re
 | Nationality Analytics | Country stats and market value analysis |
 | Advanced Insights | Smart recommendations, transfer targets, similarity engine |
 
-## 🚀 GitHub Deployment
+## 🚀 Deployment
+
+### Live Deployment
+The dashboard is currently live on Render: [https://football-analytics-60l4.onrender.com](https://football-analytics-60l4.onrender.com)
+
+### Deploy to Render
+1. **Push to GitHub** (already done):
+   ```bash
+   git add .
+   git commit -m "Ready for deployment"
+   git push origin main
+   ```
+
+2. **Deploy to Render**:
+   - Go to [render.com](https://render.com)
+   - Connect your GitHub repository
+   - Use the provided `render.yaml` configuration
+   - Click "Deploy"
 
 ### Quick Deploy to Streamlit Cloud
 1. **Push to GitHub**:
